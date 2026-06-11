@@ -4,7 +4,7 @@ Out-of-sample comparison of three volatility models for SPY 5-day-ahead
 realized variance, evaluated under walk-forward cross-validation across
 2010–2024. The point of the study is to put a classical econometric
 baseline, a conditional heteroskedasticity model, and a flexible ML model
-under the same evaluation harness — with proxy-aware loss functions and
+under the same evaluation harness with proxy-aware loss functions and
 a Diebold-Mariano test for equal predictive accuracy.
 
 ## Headline result
